@@ -9,4 +9,5 @@ First print intro, set playagain to y, while playagain is y repeat all of this. 
 Output Screenshot
 
 ![](https://github.com/gflynn2002/CS101L/blob/main/Assignment_3/Screenshots/Lab%20Output.PNG)
+
 It asks for your remainder when divided by 3, when divided by 5, and when divided by 7. Then it outputs your number and asks if you want to play again.
