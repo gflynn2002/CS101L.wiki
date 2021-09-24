@@ -5,6 +5,7 @@ Source Code Screenshot
 
 ![](https://github.com/gflynn2002/CS101L/blob/main/Assignment_3/Screenshots/Lab%20code.PNG)
 First print intro, set playagain to y, while playagain is y repeat all of this. Get rem3 as an integer input, and test to make sure it is between 0 and 2. Get rem5 and rem7, and check to make sure they aren't the same. Then test for everything between 1 to 101 if their modulo(%) or remainder is equal to rem3, rem5, and rem7 respectively. Once it finds a number that satisfies all equations print it to tell user their number was found. Then ask if the user wants to play again putting in y or Y repeats code, n or N ends it.
+
 Output Screenshot
 
 ![](https://github.com/gflynn2002/CS101L/blob/main/Assignment_3/Screenshots/Lab%20Output.PNG)
