@@ -9,3 +9,5 @@ Import string first. Then define character value it sets a number for each lette
 Output Screenshot:
 
 ![](https://github.com/gflynn2002/CS101L/blob/main/Assignment_5/Screenshots/Output%20Screenshot.PNG)
+
+The user side of things is very simple. The program presents its startup screen, asks the user for their library id, and then runs the tests as explained above.
